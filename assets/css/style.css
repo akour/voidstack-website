@@ -378,6 +378,12 @@ h1 {
   font-size: 1.12rem;
 }
 
+.about-copy a {
+  color: var(--color-cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .screenshot-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
