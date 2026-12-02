@@ -1,0 +1,17 @@
+# Void Stack: Space Stack Game
+
+> Free casual Android tower-stacking game from Habibi Apps (Google Play developer name Habibi @pps). Stack blocks from Earth's orbit into deep space. No timers and no countdowns. Plays offline. Free to install, contains ads, rated Everyone. This site does not publish a star rating or an install count.
+
+Official page: https://voidstack.habibiapps.com/
+Google Play: https://play.google.com/store/apps/details?id=com.oneapps.voidstack
+Package: com.oneapps.voidstack
+Publisher: https://habibiapps.com/#organization
+Author: https://habibiapps.com/about/#person
+Privacy: https://voidstack.habibiapps.com/privacy/
+Sitemap: https://voidstack.habibiapps.com/sitemap.xml
+
+## Pages
+
+- [Product page](https://voidstack.habibiapps.com/): Canonical page for Void Stack: Space Stack Game.
+- [Privacy policy](https://voidstack.habibiapps.com/privacy/): The game does not require an account. Google AdMob may collect advertising and usage data. Contact akour@habibiapps.com.
+- [Google Play](https://play.google.com/store/apps/details?id=com.oneapps.voidstack): Install listing for com.oneapps.voidstack.
